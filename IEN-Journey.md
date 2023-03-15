@@ -73,14 +73,14 @@ NCAS -> BCCNM -> LICENSE/REGISTRATION
   - ICAS - International Credential Assessment Service
   - ICES - International Credential Evaluation Service
 
-Refer to reference 1 and 2
+Refer to [reference 1 and 2](#references)
 
 ## What to be changed
 
 - NNAS milestones could come before or after BCCNM.
 - NNAS is optional, and its duration needs to be removed.
 - NCAS should be the first milestone.
-  - The current first NCAS milestone is `Referred to NCAS.` It might need to be changed to `Applied to NCAS.`
+  - Currently the first NCAS milestone is `Referred to NCAS.` The milestone may change to `Applied to NCAS.`
 - [IEN-815](https://eydscanada.atlassian.net/browse/IEN-815)
 
 # Acronyms 
