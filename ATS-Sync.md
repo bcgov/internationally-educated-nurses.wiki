@@ -4,7 +4,7 @@
 
 (We don't delete applicant, but we remove milestones.)
 
-## when milestones are received later in the ATS sync 
+## when milestones are received later in the ATS sync? 
 
 we'll re-add the user 
 
